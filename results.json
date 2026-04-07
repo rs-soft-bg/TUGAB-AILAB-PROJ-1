@@ -1,0 +1,232 @@
+[
+  {
+    "model": "Logistic Regression",
+    "train_time_s": 0.0024,
+    "infer_time_ms": 0.136,
+    "accuracy": 0.9825,
+    "f1": 0.9861,
+    "auc_roc": 0.9954,
+    "precision": 0.9861,
+    "recall": 0.9861,
+    "mcc": 0.9623,
+    "cv_mean": 0.9802,
+    "cv_std": 0.0128,
+    "cm": [
+      [
+        41,
+        1
+      ],
+      [
+        1,
+        71
+      ]
+    ]
+  },
+  {
+    "model": "K-Nearest Neighbors",
+    "train_time_s": 0.0004,
+    "infer_time_ms": 1566.947,
+    "accuracy": 0.9737,
+    "f1": 0.9796,
+    "auc_roc": 0.9884,
+    "precision": 0.96,
+    "recall": 1.0,
+    "mcc": 0.9442,
+    "cv_mean": 0.9692,
+    "cv_std": 0.0213,
+    "cm": [
+      [
+        39,
+        3
+      ],
+      [
+        0,
+        72
+      ]
+    ]
+  },
+  {
+    "model": "SVM (RBF)",
+    "train_time_s": 0.0111,
+    "infer_time_ms": 0.981,
+    "accuracy": 0.9825,
+    "f1": 0.9861,
+    "auc_roc": 0.995,
+    "precision": 0.9861,
+    "recall": 0.9861,
+    "mcc": 0.9623,
+    "cv_mean": 0.9714,
+    "cv_std": 0.0179,
+    "cm": [
+      [
+        41,
+        1
+      ],
+      [
+        1,
+        71
+      ]
+    ]
+  },
+  {
+    "model": "Decision Tree",
+    "train_time_s": 0.0055,
+    "infer_time_ms": 0.649,
+    "accuracy": 0.9211,
+    "f1": 0.9362,
+    "auc_roc": 0.9163,
+    "precision": 0.9565,
+    "recall": 0.9167,
+    "mcc": 0.8341,
+    "cv_mean": 0.9319,
+    "cv_std": 0.0213,
+    "cm": [
+      [
+        39,
+        3
+      ],
+      [
+        6,
+        66
+      ]
+    ]
+  },
+  {
+    "model": "Random Forest",
+    "train_time_s": 0.2618,
+    "infer_time_ms": 8.516,
+    "accuracy": 0.9561,
+    "f1": 0.9655,
+    "auc_roc": 0.9931,
+    "precision": 0.9589,
+    "recall": 0.9722,
+    "mcc": 0.9054,
+    "cv_mean": 0.9604,
+    "cv_std": 0.0192,
+    "cm": [
+      [
+        39,
+        3
+      ],
+      [
+        2,
+        70
+      ]
+    ]
+  },
+  {
+    "model": "Gradient Boosting",
+    "train_time_s": 0.7545,
+    "infer_time_ms": 1.331,
+    "accuracy": 0.9561,
+    "f1": 0.966,
+    "auc_roc": 0.9897,
+    "precision": 0.9467,
+    "recall": 0.9861,
+    "mcc": 0.9058,
+    "cv_mean": 0.9648,
+    "cv_std": 0.0128,
+    "cm": [
+      [
+        38,
+        4
+      ],
+      [
+        1,
+        71
+      ]
+    ]
+  },
+  {
+    "model": "AdaBoost",
+    "train_time_s": 0.4232,
+    "infer_time_ms": 21.327,
+    "accuracy": 0.9649,
+    "f1": 0.973,
+    "auc_roc": 0.9864,
+    "precision": 0.9474,
+    "recall": 1.0,
+    "mcc": 0.9258,
+    "cv_mean": 0.9714,
+    "cv_std": 0.0204,
+    "cm": [
+      [
+        38,
+        4
+      ],
+      [
+        0,
+        72
+      ]
+    ]
+  },
+  {
+    "model": "XGBoost",
+    "train_time_s": 0.0699,
+    "infer_time_ms": 6.843,
+    "accuracy": 0.9474,
+    "f1": 0.9589,
+    "auc_roc": 0.9931,
+    "precision": 0.9459,
+    "recall": 0.9722,
+    "mcc": 0.8864,
+    "cv_mean": 0.967,
+    "cv_std": 0.0231,
+    "cm": [
+      [
+        38,
+        4
+      ],
+      [
+        2,
+        70
+      ]
+    ]
+  },
+  {
+    "model": "LightGBM",
+    "train_time_s": 0.0677,
+    "infer_time_ms": 2.854,
+    "accuracy": 0.9561,
+    "f1": 0.966,
+    "auc_roc": 0.9891,
+    "precision": 0.9467,
+    "recall": 0.9861,
+    "mcc": 0.9058,
+    "cv_mean": 0.9692,
+    "cv_std": 0.0162,
+    "cm": [
+      [
+        38,
+        4
+      ],
+      [
+        1,
+        71
+      ]
+    ]
+  },
+  {
+    "model": "Naive Bayes",
+    "train_time_s": 0.0009,
+    "infer_time_ms": 0.212,
+    "accuracy": 0.9298,
+    "f1": 0.9444,
+    "auc_roc": 0.9868,
+    "precision": 0.9444,
+    "recall": 0.9444,
+    "mcc": 0.8492,
+    "cv_mean": 0.9319,
+    "cv_std": 0.0044,
+    "cm": [
+      [
+        38,
+        4
+      ],
+      [
+        4,
+        68
+      ]
+    ]
+  }
+]
