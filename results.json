@@ -1,8 +1,8 @@
 [
   {
     "model": "Logistic Regression",
-    "train_time_s": 0.0024,
-    "infer_time_ms": 0.136,
+    "train_time_s": 0.0081,
+    "infer_time_ms": 0.192,
     "accuracy": 0.9825,
     "f1": 0.9861,
     "auc_roc": 0.9954,
@@ -25,7 +25,7 @@
   {
     "model": "K-Nearest Neighbors",
     "train_time_s": 0.0004,
-    "infer_time_ms": 1566.947,
+    "infer_time_ms": 2236.798,
     "accuracy": 0.9737,
     "f1": 0.9796,
     "auc_roc": 0.9884,
@@ -47,8 +47,8 @@
   },
   {
     "model": "SVM (RBF)",
-    "train_time_s": 0.0111,
-    "infer_time_ms": 0.981,
+    "train_time_s": 0.0142,
+    "infer_time_ms": 1.985,
     "accuracy": 0.9825,
     "f1": 0.9861,
     "auc_roc": 0.995,
@@ -70,8 +70,8 @@
   },
   {
     "model": "Decision Tree",
-    "train_time_s": 0.0055,
-    "infer_time_ms": 0.649,
+    "train_time_s": 0.0091,
+    "infer_time_ms": 1.172,
     "accuracy": 0.9211,
     "f1": 0.9362,
     "auc_roc": 0.9163,
@@ -93,8 +93,8 @@
   },
   {
     "model": "Random Forest",
-    "train_time_s": 0.2618,
-    "infer_time_ms": 8.516,
+    "train_time_s": 0.2988,
+    "infer_time_ms": 13.018,
     "accuracy": 0.9561,
     "f1": 0.9655,
     "auc_roc": 0.9931,
@@ -116,8 +116,8 @@
   },
   {
     "model": "Gradient Boosting",
-    "train_time_s": 0.7545,
-    "infer_time_ms": 1.331,
+    "train_time_s": 0.8453,
+    "infer_time_ms": 1.428,
     "accuracy": 0.9561,
     "f1": 0.966,
     "auc_roc": 0.9897,
@@ -139,8 +139,8 @@
   },
   {
     "model": "AdaBoost",
-    "train_time_s": 0.4232,
-    "infer_time_ms": 21.327,
+    "train_time_s": 0.4885,
+    "infer_time_ms": 26.874,
     "accuracy": 0.9649,
     "f1": 0.973,
     "auc_roc": 0.9864,
@@ -162,8 +162,8 @@
   },
   {
     "model": "XGBoost",
-    "train_time_s": 0.0699,
-    "infer_time_ms": 6.843,
+    "train_time_s": 0.118,
+    "infer_time_ms": 7.984,
     "accuracy": 0.9474,
     "f1": 0.9589,
     "auc_roc": 0.9931,
@@ -185,8 +185,8 @@
   },
   {
     "model": "LightGBM",
-    "train_time_s": 0.0677,
-    "infer_time_ms": 2.854,
+    "train_time_s": 0.1077,
+    "infer_time_ms": 2.489,
     "accuracy": 0.9561,
     "f1": 0.966,
     "auc_roc": 0.9891,
@@ -208,8 +208,8 @@
   },
   {
     "model": "Naive Bayes",
-    "train_time_s": 0.0009,
-    "infer_time_ms": 0.212,
+    "train_time_s": 0.001,
+    "infer_time_ms": 0.201,
     "accuracy": 0.9298,
     "f1": 0.9444,
     "auc_roc": 0.9868,
